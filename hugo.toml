@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Listing Scam Check"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Scam listings reuse photos of real homes and real agents. Check before you pay a deposit."
